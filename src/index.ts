@@ -21,8 +21,6 @@ export const Param = {
   RadiusChild: 3,
   /** Closed-form geometric error shared by all eight. Ignored when `PerChild`. */
   ErrorChild: 4,
-  /** @deprecated Renamed to {@link Param.ErrorChild}. */
-  SpacingChild: 4,
   NearFloor: 5,
   Slope: 6,
   ViewportHeightPx: 7,

@@ -152,7 +152,7 @@ describe.skipIf(!HAS_WASM)("select_children agrees with the TypeScript oracle", 
       k.params[Param.CamY] = camY;
       k.params[Param.CamZ] = camZ;
       k.params[Param.RadiusChild] = rChild;
-      k.params[Param.SpacingChild] = spChild;
+      k.params[Param.ErrorChild] = spChild;
       k.params[Param.NearFloor] = nearFloor;
       k.params[Param.Slope] = slope;
       k.params[Param.ViewportHeightPx] = vp;
@@ -203,7 +203,7 @@ describe.skipIf(!HAS_WASM)("select_children agrees with the TypeScript oracle", 
     k.params[Param.CamY] = 1e6;
     k.params[Param.CamZ] = 1e6;
     k.params[Param.RadiusChild] = 1;
-    k.params[Param.SpacingChild] = 1;
+    k.params[Param.ErrorChild] = 1;
     k.params[Param.NearFloor] = 1;
     k.params[Param.Slope] = 0.577;
     k.params[Param.ViewportHeightPx] = 1080;
@@ -230,7 +230,7 @@ describe.skipIf(!HAS_WASM)("select_children agrees with the TypeScript oracle", 
     k.params[Param.CamY] = 0;
     k.params[Param.CamZ] = 0;
     k.params[Param.RadiusChild] = 100;
-    k.params[Param.SpacingChild] = 2;
+    k.params[Param.ErrorChild] = 2;
     k.params[Param.NearFloor] = 5;
     k.params[Param.Slope] = 0.577;
     k.params[Param.ViewportHeightPx] = 1080;

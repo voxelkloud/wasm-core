@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { createHierarchy, parsePointCloudSource } from "@voxelkloud/loader";
+import { createHierarchy, parsePotreeSource } from "@voxelkloud/format-potree";
 import {
   createLodScratch, createLodSelection, extractFrustumPlanes,
   resolveLodOptions, selectVisible,
@@ -33,7 +33,7 @@ it.skipIf(!CAN_RUN)("wasm kernels against the TypeScript oracle", async () => {
 
   console.log("dataset       budget   nodes    points        TS ms   WASM ms   speedup  identical");
   for (const [dir, budgets] of [["real",[3e6,8e6]],["large-100m",[3e6,20e6,50e6]]] as const) {
-    const src = parsePointCloudSource(JSON.parse(readFileSync(`${D}/${dir}/metadata.json`,"utf8")), URLS);
+    const src = parsePotreeSource(JSON.parse(readFileSync(`${D}/${dir}/metadata.json`,"utf8")), URLS);
     const b = readFileSync(`${D}/${dir}/hierarchy.bin`);
     const h = createHierarchy(src, { buffer: b.buffer.slice(b.byteOffset, b.byteOffset+b.byteLength) });
     await h.expandAll();

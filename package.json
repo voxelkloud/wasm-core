@@ -48,8 +48,8 @@
     "@types/node": "^26.2.0",
     "tsup": "^8.3.5",
     "typescript": "^5.9.3",
-    "vitest": "^3.2.4",
-    "@voxelkloud/view": "^0.5.0",
-    "@voxelkloud/loader": "^0.5.0"
+    "vitest": "^4.1.12",
+    "@voxelkloud/view": "^0.8.0",
+    "@voxelkloud/format-potree": "^0.5.0"
   }
 }
